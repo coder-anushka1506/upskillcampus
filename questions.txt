@@ -1,0 +1,3 @@
+What is the capital of France?|Paris
+Which planet is known as the Red Planet?|Mars
+Who wrote 'Python'?|Guido van Rossum
